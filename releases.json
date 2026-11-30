@@ -1,6 +1,18 @@
 {
-    "latest":  "1.0.0",
+    "latest":  "1.1.0",
     "releases":  [
+                     {
+                         "version":  "1.1.0",
+                         "date":  "2026-11-29",
+                         "intro":  "",
+                         "notes":  [
+                                       "The weather: today\u0027s temperature and conditions to the left or right of the date, or under it, with icons drawn in your theme\u0027s colors. Click it for the next hours and the week ahead.",
+                                       "Settings \u003e Weather: find your town, or use your location; °F or °C; and rain or snow in the moving background while it rains or snows outside."
+                                   ],
+                         "size":  553472,
+                         "sha256":  "0cffdf485526da6b336ba8d6532da8d1d1459586e10ac158c63484cefb503d49",
+                         "url":  "https://github.com/Howzit5217/clock-launcher-site/releases/download/v1.1.0/ClockLauncher.exe"
+                     },
                      {
                          "version":  "1.0.0",
                          "date":  "2026-11-17",

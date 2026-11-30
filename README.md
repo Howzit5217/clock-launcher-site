@@ -9,4 +9,4 @@ Or download **ClockLauncher.exe** from [Releases](https://github.com/Howzit5217/
 and run it. After that it updates itself: every few hours it checks this repository's latest release and puts in a
 newer one while the clock isn't being used (or when you click Update; *Settings > Help & about* to choose).
 
-This repository holds the download page and the releases. The only thing the app ever fetches is its own updates.
+This repository holds the download page and the releases. The app only goes online for its own updates and, if you turn it on, the weather for the place you choose.
