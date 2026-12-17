@@ -1,6 +1,17 @@
 {
-    "latest":  "1.1.0",
+    "latest":  "1.1.1",
     "releases":  [
+                     {
+                         "version":  "1.1.1",
+                         "date":  "2026-12-16",
+                         "intro":  "",
+                         "notes":  [
+                                       "Nothing covers the clock any more: the top bar and the status line have strips of their own above and below it, and short messages are one line in the bottom strip, so the time, the date and the weather are never hidden. The Timer and Stopwatch controls, and cards you open such as the forecast, still show on top."
+                                   ],
+                         "size":  553472,
+                         "sha256":  "e3ddae04d3df2eebf549edabf203046adc989827bae2450b68a5fce7f695bbe8",
+                         "url":  "https://github.com/Howzit5217/clock-launcher-site/releases/download/v1.1.1/ClockLauncher.exe"
+                     },
                      {
                          "version":  "1.1.0",
                          "date":  "2026-11-29",
