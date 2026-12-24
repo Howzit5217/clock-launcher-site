@@ -1,6 +1,21 @@
 {
-    "latest":  "1.1.1",
+    "latest":  "1.1.2",
     "releases":  [
+                     {
+                         "version":  "1.1.2",
+                         "date":  "2026-12-24",
+                         "intro":  "",
+                         "notes":  [
+                                       "New rain and snow icons: real raindrops and six-armed snowflakes, larger and clearer. The heavier it falls, the more there are: three for light, four for steady and five for heavy.",
+                                       "Rain is always a water color, whatever the theme (no more red rain on light themes).",
+                                       "Rain and snow in the background are easier to see: brighter, with depth, and snowflakes up close. When they follow the real weather, light rain falls thin and a downpour thick.",
+                                       "They also use about a quarter less processor time than before.",
+                                       "The forecast tells light, steady and heavy drizzle and showers apart."
+                                   ],
+                         "size":  558080,
+                         "sha256":  "f119418698b25303efdaf8dea9082d3ea8647f4cff763844678905494942cb16",
+                         "url":  "https://github.com/Howzit5217/clock-launcher-site/releases/download/v1.1.2/ClockLauncher.exe"
+                     },
                      {
                          "version":  "1.1.1",
                          "date":  "2026-12-16",
