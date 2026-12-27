@@ -1,6 +1,19 @@
 {
-    "latest":  "1.1.2",
+    "latest":  "1.1.3",
     "releases":  [
+                     {
+                         "version":  "1.1.3",
+                         "date":  "2026-12-26",
+                         "intro":  "",
+                         "notes":  [
+                                       "Every version and what changed in it is now in the app: Settings \u003e Help \u0026 about lists them all, newest first. Click a version to open or close it.",
+                                       "What\u0027s new opens that list, and shows what\u0027s in an update before you install it.",
+                                       "The download page is now on howzitstudio.com."
+                                   ],
+                         "size":  566784,
+                         "sha256":  "6c19f210d83a92860f87897b1033e7f4724dc4116bd971ee2fb3b2ec1a51c478",
+                         "url":  "https://github.com/Howzit5217/clock-launcher-site/releases/download/v1.1.3/ClockLauncher.exe"
+                     },
                      {
                          "version":  "1.1.2",
                          "date":  "2026-12-24",

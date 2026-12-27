@@ -3,7 +3,7 @@
 A beautiful, low-power desktop clock for Windows 10 and 11: 30 themes, living scenes, your own pictures,
 alarms, a timer and a stopwatch.
 
-**Get it:** https://howzit5217.github.io/clock-launcher-site/
+**Get it:** https://howzitstudio.com/apps/clock-launcher/
 
 Or download **ClockLauncher.exe** from [Releases](https://github.com/Howzit5217/clock-launcher-site/releases/latest)
 and run it. After that it updates itself: every few hours it checks this repository's latest release and puts in a
